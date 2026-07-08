@@ -1,12 +1,12 @@
 README
 
-# Pair Sum Benchmark: O(n²) vs O(n)
+# Pair  Benchmark: O(n²) vs O(n)
 
 ## Description
-This program compares two different approaches for counting pairs of numbers in a list that add up to a target value.
+ program compares two different approaches for counting pairs of numbers in a list that add up to a target value.
 
-- **Nested Loop Approach:** Checks every possible pair using two loops. This approach has a time complexity of **O(n²)**.
-- **Set Approach:** Uses a set to store previously seen numbers and quickly find matching pairs. This approach has a time complexity of **O(n)**.
+- **Nested Loop :** Checks every possible pair using two loops. This approach has a time complexity of **O(n²)**.
+- **Set :** Uses a set to store previously seen numbers and quickly find matching pairs. Has a time complexity of **O(n)**.
 
 ## How It Works
 The program:
@@ -16,4 +16,4 @@ The program:
 4. Displays the runtime comparison.
 
 ## Purpose
-This project demonstrates how choosing the right data structure can improve algorithm efficiency and shows the practical difference between **O(n²)** and **O(n)** solutions.
+project demonstrates how choosing the right data structure can improve  efficiency and shows the practical difference between **O(n²)** and **O(n)** .
